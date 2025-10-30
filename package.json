@@ -1,5 +1,5 @@
 {
-  "name": "pdftotext-mcp",
+  "name": "@iflow-mcp/pdftotext-mcp",
   "version": "1.0.0",
   "description": "A reliable Model Context Protocol server for PDF text extraction using pdftotext from poppler-utils",
   "main": "src/server.js",
